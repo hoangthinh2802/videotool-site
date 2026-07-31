@@ -1,0 +1,28 @@
+:root { color-scheme: light; font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; color: #202637; background: #f4f6fb; }
+* { box-sizing: border-box; }
+body { margin: 0; }
+a { color: #5148c8; text-decoration: none; }
+a:hover { text-decoration: underline; }
+main { width: min(1040px, calc(100% - 32px)); margin: 0 auto; }
+nav { min-height: 74px; display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid #dfe3eb; }
+nav .brand { color: #292f40; font-size: 20px; font-weight: 800; letter-spacing: -.03em; }
+nav span { display: flex; gap: 24px; }
+nav a.active { font-weight: 700; }
+.hero { min-height: 500px; display: flex; flex-direction: column; justify-content: center; align-items: flex-start; padding: 76px 0; }
+.eyebrow { color: #655de1; font-size: 12px; font-weight: 800; letter-spacing: .12em; }
+h1 { max-width: 760px; margin: 18px 0; color: #202637; font-size: clamp(40px, 7vw, 72px); line-height: 1.02; letter-spacing: -.055em; }
+.hero > p { max-width: 720px; margin: 0; color: #5d667a; font-size: 19px; line-height: 1.7; }
+.actions { display: flex; gap: 12px; margin-top: 32px; }
+.actions a { padding: 12px 16px; border: 1px solid #d7dbe5; border-radius: 10px; background: #fff; font-weight: 700; }
+.actions a.primary { border-color: #625ae0; color: #fff; background: #625ae0; }
+.grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin: 0 0 72px; }
+.grid article { padding: 24px; border: 1px solid #e0e3eb; border-radius: 16px; background: #fff; }
+.grid b { font-size: 17px; }
+.grid p { margin: 10px 0 0; color: #687186; line-height: 1.6; }
+footer { min-height: 80px; display: flex; align-items: center; justify-content: space-between; gap: 20px; border-top: 1px solid #dfe3eb; color: #737b8d; }
+.document article { width: min(760px, 100%); margin: 72px auto 90px; padding: 48px; border: 1px solid #e0e3eb; border-radius: 18px; background: #fff; }
+.document h1 { margin-top: 14px; font-size: clamp(38px, 6vw, 58px); }
+.document h2 { margin: 34px 0 10px; color: #2c3345; font-size: 20px; }
+.document p { color: #5c6578; font-size: 16px; line-height: 1.75; }
+.document footer { justify-content: center; }
+@media (max-width: 700px) { .grid { grid-template-columns: 1fr; } .document article { padding: 28px 20px; } nav span { gap: 12px; font-size: 14px; } .actions { flex-direction: column; } }
